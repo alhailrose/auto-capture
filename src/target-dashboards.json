@@ -1,0 +1,377 @@
+[
+    {
+        "folder": "GCP-Pelindo",
+        "dashboards": [
+            {
+                "name": "K8S - Back Office",
+                "variables": {
+                    "var-cluster": [
+                        "back-office-new",
+                        "Back-office-2"
+                    ]
+                }
+            },
+            {
+                "name": "K8S - Payment",
+                "variables": null
+            },
+            {
+                "name": "K8S - QA",
+                "variables": null
+            },
+            {
+                "name": "K8S - SAP",
+                "variables": null
+            },
+            {
+                "name": "Redis - SAP",
+                "variables": null
+            },
+            {
+                "name": "SQL - SAP",
+                "variables": null
+            },
+            {
+                "name": "VM - Backoffice",
+                "variables": {
+                    "var-instance_name": [
+                        "gcp-srvlpmy01",
+                        "gcp-srvlppajak01",
+                        "gcp-srvlppeproc01",
+                        "gcp-srvlpprima01",
+                        "gcp-srvlprkm01",
+                        "gcp-srvwpbios01",
+                        "gcp-srvwpgatewaypowerbi01",
+                        "gcp-srvwpsimtax",
+                        "gcp-srvlpcentra01",
+                        "gcp-srvlptanos01"
+                    ]
+                }
+            },
+            {
+                "name": "VM - Core Network",
+                "variables": null
+            },
+            {
+                "name": "VM - Payment",
+                "variables": {
+                    "var-instance_name": [
+                        "ematerai",
+                        "Ibs-api-1",
+                        "Ibs-api-2",
+                        "integration",
+                        "pelindo-pay",
+                        "payment-bank-01",
+                        "Payment-bank-02"
+                    ]
+                }
+            },
+            {
+                "name": "VM - QA",
+                "variables": null
+            },
+            {
+                "name": "VM - SAP",
+                "variables": null
+            }
+        ]
+    },
+    {
+        "folder": "HUAWEI",
+        "dashboards": [
+            {
+                "name": "Centralized Kubenertes",
+                "variables": null
+            },
+            {
+                "name": "Centralized VM",
+                "variables": null
+            }
+        ]
+    },
+    {
+        "folder": "Autogate",
+        "dashboards": [
+            {
+                "name": "DB - Autogate",
+                "variables": {
+                    "var-instance_name": [
+                        "p-gate",
+                        "autogate"
+                    ]
+                }
+            },
+            {
+                "name": "VM - Autogate",
+                "variables": null
+            }
+        ]
+    },
+    {
+        "folder": "PTOS-C",
+        "dashboards": [
+            {
+                "name": "DB - PTOS-C",
+                "variables": null
+            },
+            {
+                "name": "K8S - PTOS-C",
+                "variables": null
+            },
+            {
+                "name": "VM - PTOS-C",
+                "variables": null
+            }
+        ]
+    },
+    {
+        "folder": "PTOS-M",
+        "dashboards": [
+            {
+                "name": "DB - PTOS-M",
+                "variables": null
+            },
+            {
+                "name": "K8s-Prod-PTOSM",
+                "variables": null
+            },
+            {
+                "name": "VM - PTOS-M",
+                "variables": null
+            }
+        ]
+    },
+    {
+        "folder": "PTOS-PK",
+        "dashboards": [
+            {
+                "name": "PTOS-PK - K8S",
+                "variables": {
+                    "var-namespace": [
+                        "monitoring"
+                    ]
+                }
+            },
+            {
+                "name": "PTOS-PK VM",
+                "variables": null
+            }
+        ]
+    },
+    {
+        "folder": "PTOS-R",
+        "dashboards": [
+            {
+                "name": "DB - PTOS-R",
+                "variables": null
+            },
+            {
+                "name": "K8S - PTOS - R",
+                "variables": null
+            },
+            {
+                "name": "VM - PTOS-R",
+                "variables": null
+            }
+        ]
+    },
+    {
+        "folder": "PelindoHub",
+        "dashboards": [
+            {
+                "name": "Pelindo Hub - DB",
+                "variables": null
+            },
+            {
+                "name": "Pelindo Hub - VM",
+                "variables": {
+                    "var-instance_name": [
+                        "Dev-IBM",
+                        "prod-ibm",
+                        "Kong",
+                        "kong-db",
+                        "node-red"
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "folder": "Phinnisi",
+        "dashboards": [
+            {
+                "name": "DB - Phinnisi",
+                "variables": {
+                    "var-instance_name": [
+                        "phns",
+                        "phinnisi"
+                    ]
+                }
+            },
+            {
+                "name": "K8S Dashboard EN 20250125",
+                "variables": null
+            },
+            {
+                "name": "VM - Phinnisi",
+                "variables": null
+            }
+        ]
+    },
+    {
+        "folder": "Parama Customer Portal",
+        "dashboards": [
+            {
+                "name": "App & DB Server Parama",
+                "variables": {
+                    "var-instance_name": [
+                        "Parama Server",
+                        "Parama Database"
+                    ]
+                }
+            },
+            {
+                "name": "K8S - Parama",
+                "variables": null
+            }
+        ]
+    },
+    {
+        "folder": "TOSNUS  - Praya Belawan",
+        "dashboards": [
+            {
+                "name": "TOS NUS - Praya - Belawan",
+                "variables": {
+                    "var-instance_name": [
+                        "Palapa APP",
+                        "Palapa DB",
+                        "Praya Server",
+                        "Praya Database"
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "folder": "TOSNUS - Praya T009",
+        "dashboards": [
+            {
+                "name": "K8S - Praya 009",
+                "variables": null
+            },
+            {
+                "name": "TOS NUS - Praya - T009",
+                "variables": {
+                    "var-instance_name": [
+                        "Palapa APP",
+                        "Palapa DB",
+                        "Praya Server",
+                        "Praya Database"
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "folder": "TOSNUS - Praya TPM",
+        "dashboards": [
+            {
+                "name": "K8S - Praya TPM",
+                "variables": null
+            },
+            {
+                "name": "TOS NUS - Praya - TPM",
+                "variables": {
+                    "var-instance_name": [
+                        "Palapa APP",
+                        "Palapa DB",
+                        "Praya Server",
+                        "Praya Database"
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "folder": "TOSNUS - Praya Teluk Bayur",
+        "dashboards": [
+            {
+                "name": "TOS NUS - Praya - Teluk Bayur",
+                "variables": {
+                    "var-instance_name": [
+                        "Palapa APP",
+                        "Palapa DB",
+                        "Praya Server",
+                        "Praya Database"
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "folder": "YMS",
+        "dashboards": [
+            {
+                "name": "OCI PGSQL YMS PROD",
+                "variables": null
+            }
+        ]
+    },
+    {
+        "folder": "OCI-Pelindo",
+        "dashboards": [
+            {
+                "name": "DB Mysql - DB Pelindo",
+                "variables": null
+            },
+            {
+                "name": "DB Oracle - DB Pelindo",
+                "variables": {
+                    "var-instance_name": [
+                        "madra",
+                        "pancala",
+                        "hastina",
+                        "ayodya",
+                        "alengka",
+                        "dev"
+                    ]
+                }
+            },
+            {
+                "name": "DB SIGAP Postgres",
+                "variables": {
+                    "var-instance_name": [
+                        "Sigap Prod",
+                        "Sigap Dev"
+                    ]
+                }
+            },
+            {
+                "name": "VM - Apps",
+                "variables": {
+                    "var-instance_name": [
+                        "oci-srvlptravel01"
+                    ]
+                }
+            },
+            {
+                "name": "VM - Cloudera",
+                "variables": {
+                    "var-instance_name": [
+                        "dlake-repo",
+                        "dlake-edge",
+                        "dlake-wkr",
+                        "dlake-mstr",
+                        "dlake-util",
+                        "strm-kfk",
+                        "strm-nf",
+                        "strm-mstr",
+                        "strm-util",
+                        "freeipa",
+                        "dns-serve"
+                    ]
+                }
+            }
+        ]
+    }
+]

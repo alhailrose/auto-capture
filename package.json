@@ -1,0 +1,16 @@
+{
+  "name": "grafana-auto-capture",
+  "version": "1.0.0",
+  "description": "Automated screenshot capture for Grafana dashboards",
+  "main": "src/capture.js",
+  "scripts": {
+    "capture": "node src/capture.js",
+    "capture:single": "node src/capture.js --single",
+    "test:login": "node src/test-login.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "author": "",
+  "license": "ISC"
+}

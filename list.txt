@@ -1,0 +1,128 @@
+GCP-Pelindo
+    K8S - Back Office
+    back-office-new
+    Back-office-2
+    K8S - Payment
+    K8S - QA
+    K8S - SAP
+    Redis - SAP
+    SQL - SAP
+    VM - Backoffice
+        gcp-srvlpmy01
+        gcp-srvlppajak01
+        gcp-srvlppeproc01
+        gcp-srvlpprima01
+        gcp-srvlprkm01
+        gcp-srvwpbios01
+        gcp-srvwpgatewaypowerbi01
+        gcp-srvwpsimtax
+        gcp-srvlpcentra01
+        gcp-srvlptanos01
+    VM - Core Network
+    VM - Payment
+        ematerai
+        Ibs-api-1
+        Ibs-api-2
+        integration
+        pelindo-pay
+        payment-bank-01
+        Payment-bank-02
+    VM - QA
+    VM - SAP
+
+HUAWEI
+    Centralized Kubernetes
+    Centralized VM
+
+OCI-ILCS
+    Autogate
+        DB - Autogate
+            p-gate
+            autogate
+        VM - Autogate
+    PTOS-C
+        DB - PTOS-C
+        K8S - PTOS-C
+        VM - PTOS-C
+    PTOS-M
+        DB - PTOS-M
+        K8s-Prod-PTOSM
+        VM - PTOS-M
+    PTOS-PK (not done)
+        PTOS-PK - K8S
+            monitoring
+        PTOS-PK VM
+    PTOS-R
+        DB - PTOS-R
+        K8S - PTOS - R
+        VM - PTOS-R
+    PelindoHub
+        Pelindo Hub - DB
+        Pelindo Hub - VM - Dev-IBM
+        prod-ibm
+        Kong
+        kong-db
+        node-red
+    Phinnisi
+        DB - Phinnisi
+            phns
+            phinnisi
+        K8S Dashboard EN 20250125
+        VM - Phinnisi
+    TOS Nusantara - Praya
+        Parama Customer Portal
+            App & DB Server Parama
+            Parama Server
+            Parama Database
+            K8S - Parama
+        TOSNUS - Praya Belawan - TOS NUS - Praya - Belawan - Palapa APP
+            Palapa DB
+            Praya
+                Praya Server
+                Praya Database
+        TOSNUS - Praya T009 - K8S - Praya Q09
+            TOS NUS - Praya - T009 - Palapa APP
+            Palapa DB
+            Praya
+                Praya Server
+                Praya Database
+        TOSNUS - Praya TPM - K8S - Praya TPM
+            TOS NUS - Praya - TPM - Palapa APP
+            Palapa DB
+            Praya
+                Praya Server
+                Praya Database
+        TOSNUS - Praya Teluk Bayur - TOS NUS - Praya - Teluk Bayur - Palapa APP
+            Palapa DB
+            Praya
+                Praya Server
+                Praya Database
+    YMS
+        OCI PGSQL YMS PROD
+
+OCI-Pelindo
+    DB Mysql - DB Pelindo
+    DB Oracle - DB Pelindo
+        madra
+        pancala
+        hastina
+        ayodya
+        alengka
+        dev
+    DB SIGAP Postgres
+        Sigap Prod
+        Sigap Dev
+    VM - Apps
+        oci-srvlptravel01
+    VM - Cloudera
+        dlake-repo
+        dlake-edge
+        dlake-wkr
+        dlake-mstr
+        dlake-util
+        strm-kfk
+        strm-nf
+        strm-mstr
+        strm-util
+        freeipa
+        dns-serve

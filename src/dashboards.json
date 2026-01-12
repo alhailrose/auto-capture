@@ -1,0 +1,764 @@
+[
+  {
+    "uid": "eewwyf8v78l4we",
+    "title": "[Ingress Nginx Controller] MCH Dev Traffic Monitoring",
+    "url": "https://monitoring.ilcs.co.id/d/eewwyf8v78l4we/88bf5698-918a-5748-af64-32d3b42f0427",
+    "folderTitle": "DMDC"
+  },
+  {
+    "uid": "fewuuu11ifldse",
+    "title": "[Ingress Nginx Controller] YMS Dev Traffic Monitoring",
+    "url": "https://monitoring.ilcs.co.id/d/fewuuu11ifldse/2d77b5c7-3d49-5fb2-83fa-1ab8726fb76b",
+    "folderTitle": "DMDC"
+  },
+  {
+    "uid": "bezmikifu95vkd",
+    "title": "[Ingress Nginx Controller] YMS Prod Traffic Monitoring",
+    "url": "https://monitoring.ilcs.co.id/d/bezmikifu95vkd/84fc7284-4348-59e8-9feb-35eced6d9e2f",
+    "folderTitle": "DMDC"
+  },
+  {
+    "uid": "dezikg3xxqqyoe",
+    "title": "Alert",
+    "url": "https://monitoring.ilcs.co.id/d/dezikg3xxqqyoe/alert",
+    "folderTitle": "Centralized"
+  },
+  {
+    "uid": "aebxp4np1fy80b",
+    "title": "App & DB Server Parama",
+    "url": "https://monitoring.ilcs.co.id/d/aebxp4np1fy80b/app-and-db-server-parama",
+    "folderTitle": "Parama Customer Portal"
+  },
+  {
+    "uid": "cez20icoyct1ca",
+    "title": "Assets",
+    "url": "https://monitoring.ilcs.co.id/d/cez20icoyct1ca/assets",
+    "folderTitle": "GCP"
+  },
+  {
+    "uid": "aez3tifqjv0n4f",
+    "title": "Assets",
+    "url": "https://monitoring.ilcs.co.id/d/aez3tifqjv0n4f/assets",
+    "folderTitle": "OCI - HO"
+  },
+  {
+    "uid": "aez3tifqjv0n4f1",
+    "title": "Assets",
+    "url": "https://monitoring.ilcs.co.id/d/aez3tifqjv0n4f1/assets",
+    "folderTitle": "OCI - ILCS"
+  },
+  {
+    "uid": "cez20icoyct1cadfsd",
+    "title": "Assets",
+    "url": "https://monitoring.ilcs.co.id/d/cez20icoyct1cadfsd/assets",
+    "folderTitle": "HUAWEI"
+  },
+  {
+    "uid": "benpl0i8wterkd",
+    "title": "Availability - Application",
+    "url": "https://monitoring.ilcs.co.id/d/benpl0i8wterkd/availability-application",
+    "folderTitle": "Report"
+  },
+  {
+    "uid": "deu5687emkwlce",
+    "title": "Availability - Infrastructure",
+    "url": "https://monitoring.ilcs.co.id/d/deu5687emkwlce/availability-infrastructure",
+    "folderTitle": "Report"
+  },
+  {
+    "uid": "feyjey9n7kyrkd",
+    "title": "Backend LB",
+    "url": "https://monitoring.ilcs.co.id/d/feyjey9n7kyrkd/backend-lb",
+    "folderTitle": "PelindoHub"
+  },
+  {
+    "uid": "cezp5v5ej4f0gcddf",
+    "title": "Centralized Kubenertes",
+    "url": "https://monitoring.ilcs.co.id/d/cezp5v5ej4f0gcddf/centralized-kubenertes",
+    "folderTitle": "HUAWEI"
+  },
+  {
+    "uid": "cezp5v5ej4f0gc",
+    "title": "Centralized Kubenertes",
+    "url": "https://monitoring.ilcs.co.id/d/cezp5v5ej4f0gc/centralized-kubenertes",
+    "folderTitle": "HUAWEI"
+  },
+  {
+    "uid": "cdyyfytqtixogfdsfdsf",
+    "title": "Centralized RDS",
+    "url": "https://monitoring.ilcs.co.id/d/cdyyfytqtixogfdsfdsf/centralized-rds",
+    "folderTitle": "HUAWEI"
+  },
+  {
+    "uid": "portefaix_node_fleet_overview",
+    "title": "Centralized VM",
+    "url": "https://monitoring.ilcs.co.id/d/portefaix_node_fleet_overview/centralized-vm",
+    "folderTitle": "HUAWEI"
+  },
+  {
+    "uid": "portefaix_node_fleet_overviewdsd",
+    "title": "Centralized VM",
+    "url": "https://monitoring.ilcs.co.id/d/portefaix_node_fleet_overviewdsd/centralized-vm",
+    "folderTitle": "HUAWEI"
+  },
+  {
+    "uid": "cefogwvbsp2bkc",
+    "title": "Cloud Armor - All",
+    "url": "https://monitoring.ilcs.co.id/d/cefogwvbsp2bkc/cloud-armor-all",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "ef1a3ywonkrnke",
+    "title": "Cloud SQL",
+    "url": "https://monitoring.ilcs.co.id/d/ef1a3ywonkrnke/cloud-sql",
+    "folderTitle": "GCP"
+  },
+  {
+    "uid": "dexrj5px3pon4d",
+    "title": "Cluster Apps Huawei",
+    "url": "https://monitoring.ilcs.co.id/d/dexrj5px3pon4d/cluster-apps-huawei",
+    "folderTitle": "HUAWEI"
+  },
+  {
+    "uid": "cexxv61db1ukgd",
+    "title": "Cluster Apps Huawei - Gateway Istio",
+    "url": "https://monitoring.ilcs.co.id/d/cexxv61db1ukgd/cluster-apps-huawei-gateway-istio",
+    "folderTitle": "HUAWEI"
+  },
+  {
+    "uid": "bezip0miq9n9cb",
+    "title": "Cluster Kubernetes",
+    "url": "https://monitoring.ilcs.co.id/d/bezip0miq9n9cb/cluster-kubernetes",
+    "folderTitle": "Servant"
+  },
+  {
+    "uid": "cezw6bfldgl4we",
+    "title": "Cluster Kubernetes",
+    "url": "https://monitoring.ilcs.co.id/d/cezw6bfldgl4we/cluster-kubernetes",
+    "folderTitle": "OCI - ILCS"
+  },
+  {
+    "uid": "deyflbnkv7wn4f",
+    "title": "Cluster Kubernetes",
+    "url": "https://monitoring.ilcs.co.id/d/deyflbnkv7wn4f/cluster-kubernetes",
+    "folderTitle": "GCP"
+  },
+  {
+    "uid": "MtZyHmbIk",
+    "title": "Content Delivery Network (CDN)",
+    "url": "https://monitoring.ilcs.co.id/d/MtZyHmbIk/content-delivery-network-cdn",
+    "folderTitle": "HUAWEI"
+  },
+  {
+    "uid": "ee8qpuyfkq5tsc",
+    "title": "Database",
+    "url": "https://monitoring.ilcs.co.id/d/ee8qpuyfkq5tsc/database",
+    "folderTitle": "OCI-Pelindo"
+  },
+  {
+    "uid": "delu3i7npgqo0d",
+    "title": "DB - Autogate",
+    "url": "https://monitoring.ilcs.co.id/d/delu3i7npgqo0d/db-autogate",
+    "folderTitle": "Autogate"
+  },
+  {
+    "uid": "ef5jvjlkgbi0wf",
+    "title": "DB - MySQL",
+    "url": "https://monitoring.ilcs.co.id/d/ef5jvjlkgbi0wf/db-mysql",
+    "folderTitle": "OCI - HO"
+  },
+  {
+    "uid": "df3s92klm9ybke",
+    "title": "DB - Oracle",
+    "url": "https://monitoring.ilcs.co.id/d/df3s92klm9ybke/db-oracle",
+    "folderTitle": "OCI - HO"
+  },
+  {
+    "uid": "deiv4bn1a5w5ce",
+    "title": "DB - Phinnisi",
+    "url": "https://monitoring.ilcs.co.id/d/deiv4bn1a5w5ce/db-phinnisi",
+    "folderTitle": "Phinnisi"
+  },
+  {
+    "uid": "af5dd88n7dbswa",
+    "title": "DB - Posgresql",
+    "url": "https://monitoring.ilcs.co.id/d/af5dd88n7dbswa/db-posgresql",
+    "folderTitle": "OCI - HO"
+  },
+  {
+    "uid": "bel209p25mku8c",
+    "title": "DB - PTOS-C",
+    "url": "https://monitoring.ilcs.co.id/d/bel209p25mku8c/db-ptos-c",
+    "folderTitle": "PTOS-C"
+  },
+  {
+    "uid": "bem1fxlwdl69sd",
+    "title": "DB - PTOS-M",
+    "url": "https://monitoring.ilcs.co.id/d/bem1fxlwdl69sd/db-ptos-m",
+    "folderTitle": "PTOS-M"
+  },
+  {
+    "uid": "cel22zh7taxa8d",
+    "title": "DB - PTOS-R",
+    "url": "https://monitoring.ilcs.co.id/d/cel22zh7taxa8d/db-ptos-r",
+    "folderTitle": "PTOS-R"
+  },
+  {
+    "uid": "y3gun4vh5yceftm6u",
+    "title": "DB Mysql - DB Pelindo",
+    "url": "https://monitoring.ilcs.co.id/d/y3gun4vh5yceftm6u/db-mysql-db-pelindo",
+    "folderTitle": "OCI-Pelindo"
+  },
+  {
+    "uid": "y3gun4vh5ycefng78",
+    "title": "DB Oracle - DB Pelindo",
+    "url": "https://monitoring.ilcs.co.id/d/y3gun4vh5ycefng78/db-oracle-db-pelindo",
+    "folderTitle": "OCI-Pelindo"
+  },
+  {
+    "uid": "cejrks918xtkwb",
+    "title": "DB SIGAP Postgres",
+    "url": "https://monitoring.ilcs.co.id/d/cejrks918xtkwb/db-sigap-postgres",
+    "folderTitle": "OCI-Pelindo"
+  },
+  {
+    "uid": "af2shfumgk5c0c",
+    "title": "DMDC/MCH [ADHARA] PROD Cluster  Resource & Traffic Monitoring",
+    "url": "https://monitoring.ilcs.co.id/d/af2shfumgk5c0c/cdc35d7f-d441-5737-89f3-5662035dbec6",
+    "folderTitle": "DMDC"
+  },
+  {
+    "uid": "cewynuep13nr4a",
+    "title": "DMDC/Priok Cluster  Resource & Traffic Monitoring",
+    "url": "https://monitoring.ilcs.co.id/d/cewynuep13nr4a/dmdc-priok-cluster-resource-and-traffic-monitoring",
+    "folderTitle": "DMDC"
+  },
+  {
+    "uid": "cex0enm613jswc",
+    "title": "DMDC/YMSDEV Cluster  Resource & Traffic Monitoring",
+    "url": "https://monitoring.ilcs.co.id/d/cex0enm613jswc/1446a6f1-bb89-5b2e-9f4b-7aee23e9b8aa",
+    "folderTitle": "DMDC"
+  },
+  {
+    "uid": "cezmknhxmvdhcc",
+    "title": "DMDC/YMSPROD Cluster  Resource & Traffic Monitoring",
+    "url": "https://monitoring.ilcs.co.id/d/cezmknhxmvdhcc/3fc6c8d9-c370-594a-bf22-02bb0649772c",
+    "folderTitle": "DMDC"
+  },
+  {
+    "uid": "adyxtb2y2aqrke",
+    "title": "Elastic Load Balancer (ELB)",
+    "url": "https://monitoring.ilcs.co.id/d/adyxtb2y2aqrke/elastic-load-balancer-elb",
+    "folderTitle": "HUAWEI"
+  },
+  {
+    "uid": "der44m15950qod",
+    "title": "Gateway Istio",
+    "url": "https://monitoring.ilcs.co.id/d/der44m15950qod/gateway-istio",
+    "folderTitle": "Dev Tosnus"
+  },
+  {
+    "uid": "eezb9b1gwjksgd",
+    "title": "Gateway Istio",
+    "url": "https://monitoring.ilcs.co.id/d/eezb9b1gwjksgd/gateway-istio",
+    "folderTitle": "JIIPE"
+  },
+  {
+    "uid": "cey479vts11xce",
+    "title": "GCP Load Balancer",
+    "url": "https://monitoring.ilcs.co.id/d/cey479vts11xce/gcp-load-balancer",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "rEqu1u5ue",
+    "title": "HAProxy",
+    "url": "https://monitoring.ilcs.co.id/d/rEqu1u5ue/haproxy",
+    "folderTitle": "OCI - ILCS"
+  },
+  {
+    "uid": "be62vt3d055ogf",
+    "title": "HTTP/S GCP Load Balancer Monitoring",
+    "url": "https://monitoring.ilcs.co.id/d/be62vt3d055ogf/http-s-gcp-load-balancer-monitoring",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "aelueelkpw9a8e",
+    "title": "Huawei",
+    "url": "https://monitoring.ilcs.co.id/d/aelueelkpw9a8e/huawei",
+    "folderTitle": "HUAWEI"
+  },
+  {
+    "uid": "eexfbo85ofwu8e",
+    "title": "Interconnect",
+    "url": "https://monitoring.ilcs.co.id/d/eexfbo85ofwu8e/interconnect",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "4b5eyvtcae4b6eby3",
+    "title": "K8S - All [DRAF]",
+    "url": "https://monitoring.ilcs.co.id/d/4b5eyvtcae4b6eby3/k8s-all-draf",
+    "folderTitle": "OCI-ILCS"
+  },
+  {
+    "uid": "ferdmagigyzggb",
+    "title": "K8S - Back Office",
+    "url": "https://monitoring.ilcs.co.id/d/ferdmagigyzggb/k8s-back-office",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "beih9d84v3im8a1",
+    "title": "K8S - Parama",
+    "url": "https://monitoring.ilcs.co.id/d/beih9d84v3im8a1/k8s-parama",
+    "folderTitle": "Parama Customer Portal"
+  },
+  {
+    "uid": "87v4vm98cfrvr2v3",
+    "title": "K8S - Payment",
+    "url": "https://monitoring.ilcs.co.id/d/87v4vm98cfrvr2v3/k8s-payment",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "beih9d84v3im8a",
+    "title": "K8S - Praya 009",
+    "url": "https://monitoring.ilcs.co.id/d/beih9d84v3im8a/k8s-praya-009",
+    "folderTitle": "TOSNUS - Praya T009"
+  },
+  {
+    "uid": "beih9d84v3im8a13",
+    "title": "K8S - Praya TPM",
+    "url": "https://monitoring.ilcs.co.id/d/beih9d84v3im8a13/k8s-praya-tpm",
+    "folderTitle": "TOSNUS - Praya TPM"
+  },
+  {
+    "uid": "eeztaxvyskflse",
+    "title": "K8S - PTOS - R",
+    "url": "https://monitoring.ilcs.co.id/d/eeztaxvyskflse/k8s-ptos-r",
+    "folderTitle": "PTOS-R"
+  },
+  {
+    "uid": "fewuj1qnz94w0c",
+    "title": "K8S - PTOS-C",
+    "url": "https://monitoring.ilcs.co.id/d/fewuj1qnz94w0c/k8s-ptos-c",
+    "folderTitle": "PTOS-C"
+  },
+  {
+    "uid": "8n45gbev55gnv3",
+    "title": "K8S - QA",
+    "url": "https://monitoring.ilcs.co.id/d/8n45gbev55gnv3/k8s-qa",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "ceu58oumv3qiod",
+    "title": "K8S - SAP",
+    "url": "https://monitoring.ilcs.co.id/d/ceu58oumv3qiod/k8s-sap",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "cen4tz2yzj5z4b",
+    "title": "K8S Dashboard EN 20250125",
+    "url": "https://monitoring.ilcs.co.id/d/cen4tz2yzj5z4b/k8s-dashboard-en-20250125",
+    "folderTitle": "Phinnisi"
+  },
+  {
+    "uid": "c3b5d167-1f36-4b6a-99e3-7cb03e1a68fc",
+    "title": "K8s-Prod-PTOSM",
+    "url": "https://monitoring.ilcs.co.id/d/c3b5d167-1f36-4b6a-99e3-7cb03e1a68fc/k8s-prod-ptosm",
+    "folderTitle": "PTOS-M"
+  },
+  {
+    "uid": "mY9p7dQmz",
+    "title": "Kong (official)",
+    "url": "https://monitoring.ilcs.co.id/d/mY9p7dQmz/kong-official",
+    "folderTitle": "General"
+  },
+  {
+    "uid": "garysdevil-kube-state-metrics-v2",
+    "title": "kube-state-metrics-v2 - Cluster Lab",
+    "url": "https://monitoring.ilcs.co.id/d/garysdevil-kube-state-metrics-v2/kube-state-metrics-v2-cluster-lab",
+    "folderTitle": "Cluster-Lab"
+  },
+  {
+    "uid": "c3b5d167-1f36-4b6a-99e3-7cb03e1a69ff",
+    "title": "Kuberentes Dashboard",
+    "url": "https://monitoring.ilcs.co.id/d/c3b5d167-1f36-4b6a-99e3-7cb03e1a69ff/kuberentes-dashboard",
+    "folderTitle": "General"
+  },
+  {
+    "uid": "eeqtgfkev7rwge",
+    "title": "Kubernetes",
+    "url": "https://monitoring.ilcs.co.id/d/eeqtgfkev7rwge/kubernetes",
+    "folderTitle": "Dev Tosnus"
+  },
+  {
+    "uid": "4XuMd2Iiz",
+    "title": "Kubernetes Cluster",
+    "url": "https://monitoring.ilcs.co.id/d/4XuMd2Iiz/kubernetes-cluster",
+    "folderTitle": "Phinnisi"
+  },
+  {
+    "uid": "eksdemodb",
+    "title": "Kubernetes Cluster  9844",
+    "url": "https://monitoring.ilcs.co.id/d/eksdemodb/kubernetes-cluster-9844",
+    "folderTitle": "Phinnisi"
+  },
+  {
+    "uid": "cen4tutf28m4gd",
+    "title": "Kubernetes cluster monitoring (via Prometheus)",
+    "url": "https://monitoring.ilcs.co.id/d/cen4tutf28m4gd/kubernetes-cluster-monitoring-via-prometheus",
+    "folderTitle": "Phinnisi"
+  },
+  {
+    "uid": "ceiz1vwlkj08we",
+    "title": "Kubernetes cluster monitoring (via Prometheus)",
+    "url": "https://monitoring.ilcs.co.id/d/ceiz1vwlkj08we/kubernetes-cluster-monitoring-via-prometheus",
+    "folderTitle": "General"
+  },
+  {
+    "uid": "ceigkdmo9aqyob",
+    "title": "Kubernetes cluster monitoring (via Prometheus)",
+    "url": "https://monitoring.ilcs.co.id/d/ceigkdmo9aqyob/kubernetes-cluster-monitoring-via-prometheus",
+    "folderTitle": "OCI-ILCS"
+  },
+  {
+    "uid": "fadfafadfad",
+    "title": "Kubernetes cluster monitoring (via Prometheus) - Cluster lab",
+    "url": "https://monitoring.ilcs.co.id/d/fadfafadfad/7d76c4bf-519a-57bf-86c2-973d625ad32d",
+    "folderTitle": "Cluster-Lab"
+  },
+  {
+    "uid": "ae954lsbz0j5se",
+    "title": "Network",
+    "url": "https://monitoring.ilcs.co.id/d/ae954lsbz0j5se/network",
+    "folderTitle": "OCI-Pelindo"
+  },
+  {
+    "uid": "fe9g5f9uv4sg0b",
+    "title": "Network",
+    "url": "https://monitoring.ilcs.co.id/d/fe9g5f9uv4sg0b/network",
+    "folderTitle": "OCI-ILCS"
+  },
+  {
+    "uid": "af16q4tyar11cf",
+    "title": "Network",
+    "url": "https://monitoring.ilcs.co.id/d/af16q4tyar11cf/network",
+    "folderTitle": "GCP"
+  },
+  {
+    "uid": "af3hsle21mlmoe",
+    "title": "Network",
+    "url": "https://monitoring.ilcs.co.id/d/af3hsle21mlmoe/network",
+    "folderTitle": "OCI - HO"
+  },
+  {
+    "uid": "dev1jtli64kqoe",
+    "title": "New dashboard",
+    "url": "https://monitoring.ilcs.co.id/d/dev1jtli64kqoe/new-dashboard",
+    "folderTitle": "Phinnisi"
+  },
+  {
+    "uid": "rYdddlPWka",
+    "title": "Node Exporter Full",
+    "url": "https://monitoring.ilcs.co.id/d/rYdddlPWka/node-exporter-full",
+    "folderTitle": "General"
+  },
+  {
+    "uid": "rYdddlPWkq",
+    "title": "Node Exporter Full",
+    "url": "https://monitoring.ilcs.co.id/d/rYdddlPWkq/node-exporter-full",
+    "folderTitle": "OCI-ILCS"
+  },
+  {
+    "uid": "rYdddlPWkb",
+    "title": "Node Exporter Full - Cluster Lab",
+    "url": "https://monitoring.ilcs.co.id/d/rYdddlPWkb/node-exporter-full-cluster-lab",
+    "folderTitle": "Cluster-Lab"
+  },
+  {
+    "uid": "ddy1u4texi4g0c",
+    "title": "OCI - Compute - Production Copy",
+    "url": "https://monitoring.ilcs.co.id/d/ddy1u4texi4g0c/oci-compute-production-copy",
+    "folderTitle": "General"
+  },
+  {
+    "uid": "c3b5d167-1f36-4b6a-99e3-devtosnus",
+    "title": "OCI - Dev-Tosnus-Cluster",
+    "url": "https://monitoring.ilcs.co.id/d/c3b5d167-1f36-4b6a-99e3-devtosnus/oci-dev-tosnus-cluster",
+    "folderTitle": "General"
+  },
+  {
+    "uid": "c3b5d167-1f36-4b6a-99e3-7cb03e1a69fc",
+    "title": "OCI - Qa cluster",
+    "url": "https://monitoring.ilcs.co.id/d/c3b5d167-1f36-4b6a-99e3-7cb03e1a69fc/oci-qa-cluster",
+    "folderTitle": "General"
+  },
+  {
+    "uid": "nirzak-ocimon",
+    "title": "OCI Monitoring",
+    "url": "https://monitoring.ilcs.co.id/d/nirzak-ocimon/oci-monitoring",
+    "folderTitle": "General"
+  },
+  {
+    "uid": "ff2sdpfixhrswb",
+    "title": "OCI PGSQL MCH PROD",
+    "url": "https://monitoring.ilcs.co.id/d/ff2sdpfixhrswb/oci-pgsql-mch-prod",
+    "folderTitle": "MCH Adhara"
+  },
+  {
+    "uid": "df2sg9m0gag3kf",
+    "title": "OCI PGSQL YMS PROD",
+    "url": "https://monitoring.ilcs.co.id/d/df2sg9m0gag3kf/oci-pgsql-yms-prod",
+    "folderTitle": "YMS"
+  },
+  {
+    "uid": "fex1ye74dkao0e",
+    "title": "OCI PostgreSQL DB - YMS Dev Utilization",
+    "url": "https://monitoring.ilcs.co.id/d/fex1ye74dkao0e/oci-postgresql-db-yms-dev-utilization",
+    "folderTitle": "DMDC"
+  },
+  {
+    "uid": "Tsp_D5ydIS",
+    "title": "OCI VCN  Resource Monitoring",
+    "url": "https://monitoring.ilcs.co.id/d/Tsp_D5ydIS/oci-vcn-resource-monitoring",
+    "folderTitle": "General"
+  },
+  {
+    "uid": "feigwr89cdp1cd",
+    "title": "Pelindo Hub  - DB",
+    "url": "https://monitoring.ilcs.co.id/d/feigwr89cdp1cd/pelindo-hub-db",
+    "folderTitle": "PelindoHub"
+  },
+  {
+    "uid": "demc1ufes7fuoe",
+    "title": "Pelindo Hub  - VM",
+    "url": "https://monitoring.ilcs.co.id/d/demc1ufes7fuoe/pelindo-hub-vm",
+    "folderTitle": "PelindoHub"
+  },
+  {
+    "uid": "v5ciIbUZz",
+    "title": "PostgreSQL Exporter",
+    "url": "https://monitoring.ilcs.co.id/d/v5ciIbUZz/postgresql-exporter",
+    "folderTitle": "JIIPE"
+  },
+  {
+    "uid": "beih9d84v3im8a121",
+    "title": "PTOS-PK - K8S",
+    "url": "https://monitoring.ilcs.co.id/d/beih9d84v3im8a121/ptos-pk-k8s",
+    "folderTitle": "PTOS-PK"
+  },
+  {
+    "uid": "beo32qxo22z28e1",
+    "title": "PTOS-PK VM",
+    "url": "https://monitoring.ilcs.co.id/d/beo32qxo22z28e1/ptos-pk-vm",
+    "folderTitle": "PTOS-PK"
+  },
+  {
+    "uid": "eeu5c3dxxotfkc",
+    "title": "Redis - SAP",
+    "url": "https://monitoring.ilcs.co.id/d/eeu5c3dxxotfkc/redis-sap",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "cdyyfytqtixogfsd",
+    "title": "Relational Database Service (RDS)",
+    "url": "https://monitoring.ilcs.co.id/d/cdyyfytqtixogfsd/relational-database-service-rds",
+    "folderTitle": "HUAWEI"
+  },
+  {
+    "uid": "aeu5916cfad4wb",
+    "title": "SQL - SAP",
+    "url": "https://monitoring.ilcs.co.id/d/aeu5916cfad4wb/sql-sap",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "cegbo5i2oc7b4f",
+    "title": "TEST CUSTOM SLA",
+    "url": "https://monitoring.ilcs.co.id/d/cegbo5i2oc7b4f/test-custom-sla",
+    "folderTitle": "General"
+  },
+  {
+    "uid": "df200nk6fxhxcb",
+    "title": "TEST LOKI",
+    "url": "https://monitoring.ilcs.co.id/d/df200nk6fxhxcb/test-loki",
+    "folderTitle": "General"
+  },
+  {
+    "uid": "de4zkrji0nu2oa",
+    "title": "TOS NUS - Praya - Belawan",
+    "url": "https://monitoring.ilcs.co.id/d/de4zkrji0nu2oa/tos-nus-praya-belawan",
+    "folderTitle": "TOSNUS  - Praya Belawan"
+  },
+  {
+    "uid": "beo32qxo22z28e",
+    "title": "TOS NUS - Praya - T009",
+    "url": "https://monitoring.ilcs.co.id/d/beo32qxo22z28e/tos-nus-praya-t009",
+    "folderTitle": "TOSNUS - Praya T009"
+  },
+  {
+    "uid": "fe4ymu9b0d3pca",
+    "title": "TOS NUS - Praya - Teluk Bayur",
+    "url": "https://monitoring.ilcs.co.id/d/fe4ymu9b0d3pca/tos-nus-praya-teluk-bayur",
+    "folderTitle": "TOSNUS - Praya Teluk Bayur"
+  },
+  {
+    "uid": "fe4z1gsviolc0b",
+    "title": "TOS NUS - Praya - TPM",
+    "url": "https://monitoring.ilcs.co.id/d/fe4z1gsviolc0b/tos-nus-praya-tpm",
+    "folderTitle": "TOSNUS - Praya TPM"
+  },
+  {
+    "uid": "eegsfr6lc38xsf",
+    "title": "TOS Nusantara - Praya - All",
+    "url": "https://monitoring.ilcs.co.id/d/eegsfr6lc38xsf/tos-nusantara-praya-all",
+    "folderTitle": "TOS Nusantara - Praya"
+  },
+  {
+    "uid": "CN8E-vZ7k",
+    "title": "Uptime Kuma - Metrics",
+    "url": "https://monitoring.ilcs.co.id/d/CN8E-vZ7k/uptime-kuma-metrics",
+    "folderTitle": "General"
+  },
+  {
+    "uid": "See9ai7AhphoaY9phai6aewee3chia",
+    "title": "Uptime Kuma - SLA/Latency/Certs",
+    "url": "https://monitoring.ilcs.co.id/d/See9ai7AhphoaY9phai6aewee3chia/uptime-kuma-sla-latency-certs",
+    "folderTitle": "General"
+  },
+  {
+    "uid": "ferwjfvuby4u8a",
+    "title": "Uptime Kuma - SLA/Latency/Certs-SLA Report",
+    "url": "https://monitoring.ilcs.co.id/d/ferwjfvuby4u8a/uptime-kuma-sla-latency-certs-sla-report",
+    "folderTitle": "General"
+  },
+  {
+    "uid": "be954464vl2pseasc",
+    "title": "VM - Apps",
+    "url": "https://monitoring.ilcs.co.id/d/be954464vl2pseasc/vm-apps",
+    "folderTitle": "OCI-Pelindo"
+  },
+  {
+    "uid": "celu5rhsexddsa",
+    "title": "VM - Autogate",
+    "url": "https://monitoring.ilcs.co.id/d/celu5rhsexddsa/vm-autogate",
+    "folderTitle": "Autogate"
+  },
+  {
+    "uid": "uvynm29tgf2tcf",
+    "title": "VM - Backoffice",
+    "url": "https://monitoring.ilcs.co.id/d/uvynm29tgf2tcf/vm-backoffice",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "be954464vl2pse",
+    "title": "VM - Cloudera",
+    "url": "https://monitoring.ilcs.co.id/d/be954464vl2pse/vm-cloudera",
+    "folderTitle": "OCI-Pelindo"
+  },
+  {
+    "uid": "nu95bhcbw8yf",
+    "title": "VM - Core Network",
+    "url": "https://monitoring.ilcs.co.id/d/nu95bhcbw8yf/vm-core-network",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "ff2ksf9i8a6m8a",
+    "title": "VM - Linux",
+    "url": "https://monitoring.ilcs.co.id/d/ff2ksf9i8a6m8a/vm-linux",
+    "folderTitle": "OCI - ILCS"
+  },
+  {
+    "uid": "af07ru9ki1b0ga",
+    "title": "VM - Linux",
+    "url": "https://monitoring.ilcs.co.id/d/af07ru9ki1b0ga/vm-linux",
+    "folderTitle": "OCI - HO"
+  },
+  {
+    "uid": "df07rysvmjx1cc",
+    "title": "VM - Linux",
+    "url": "https://monitoring.ilcs.co.id/d/df07rysvmjx1cc/vm-linux",
+    "folderTitle": "GCP"
+  },
+  {
+    "uid": "advadwnf34b34",
+    "title": "VM - Payment",
+    "url": "https://monitoring.ilcs.co.id/d/advadwnf34b34/vm-payment",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "advadwnf34b34n",
+    "title": "VM - Payment - Pelindo Pay",
+    "url": "https://monitoring.ilcs.co.id/d/advadwnf34b34n/vm-payment-pelindo-pay",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "fegsg889m1vk0d",
+    "title": "VM - Phinnisi",
+    "url": "https://monitoring.ilcs.co.id/d/fegsg889m1vk0d/vm-phinnisi",
+    "folderTitle": "Phinnisi"
+  },
+  {
+    "uid": "fqqqegsg889m1vk0de",
+    "title": "VM - PTOS-C",
+    "url": "https://monitoring.ilcs.co.id/d/fqqqegsg889m1vk0de/vm-ptos-c",
+    "folderTitle": "PTOS-C"
+  },
+  {
+    "uid": "fe4z1gsviolc0b1",
+    "title": "VM - PTOS-M",
+    "url": "https://monitoring.ilcs.co.id/d/fe4z1gsviolc0b1/vm-ptos-m",
+    "folderTitle": "PTOS-M"
+  },
+  {
+    "uid": "eel1u3nlpkzy8c",
+    "title": "VM - PTOS-R",
+    "url": "https://monitoring.ilcs.co.id/d/eel1u3nlpkzy8c/vm-ptos-r",
+    "folderTitle": "PTOS-R"
+  },
+  {
+    "uid": "den1cqwgkwa9sa",
+    "title": "VM - QA",
+    "url": "https://monitoring.ilcs.co.id/d/den1cqwgkwa9sa/vm-qa",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "v87g8m9c4f8ng9",
+    "title": "VM - SAP",
+    "url": "https://monitoring.ilcs.co.id/d/v87g8m9c4f8ng9/vm-sap",
+    "folderTitle": "GCP-Pelindo"
+  },
+  {
+    "uid": "cez3upotircw0b",
+    "title": "VM - Windows",
+    "url": "https://monitoring.ilcs.co.id/d/cez3upotircw0b/vm-windows",
+    "folderTitle": "OCI - HO"
+  },
+  {
+    "uid": "bey7rgxvk9b0ga",
+    "title": "VM - Windows",
+    "url": "https://monitoring.ilcs.co.id/d/bey7rgxvk9b0ga/vm-windows",
+    "folderTitle": "GCP"
+  },
+  {
+    "uid": "id-huawei-201",
+    "title": "VPC, VPN and Bandwidth",
+    "url": "https://monitoring.ilcs.co.id/d/id-huawei-201/vpc-vpn-and-bandwidth",
+    "folderTitle": "HUAWEI"
+  },
+  {
+    "uid": "rYdddlPWk",
+    "title": "x",
+    "url": "https://monitoring.ilcs.co.id/d/rYdddlPWk/x",
+    "folderTitle": "General"
+  },
+  {
+    "uid": "cdyyfytqtixogf",
+    "title": "关系型数据库(RDS)",
+    "url": "https://monitoring.ilcs.co.id/d/cdyyfytqtixogf/e585b3-e7b3bb-e59e8b-e695b0-e68dae-e5ba93-rds",
+    "folderTitle": "HUAWEI"
+  },
+  {
+    "uid": "cen08o5bh77r4csffs",
+    "title": "虚拟专用网络 VPN",
+    "url": "https://monitoring.ilcs.co.id/d/cen08o5bh77r4csffs/e8999a-e68b9f-e4b893-e794a8-e7bd91-e7bb9c-vpn",
+    "folderTitle": "HUAWEI"
+  }
+]

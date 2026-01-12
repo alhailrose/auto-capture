@@ -1,0 +1,19 @@
+{
+    "grafana": {
+        "baseUrl": "https://monitoring.ilcs.co.id",
+        "username": "icscompute",
+        "password": "icsW4tch!"
+    },
+    "capture": {
+        "timeRange": "now-7d",
+        "timeRangeDisplay": "Last 7 days",
+        "outputDir": "./output",
+        "format": "png",
+        "fullPage": false,
+        "waitForPanels": 10000,
+        "viewport": {
+            "width": 1920,
+            "height": 1080
+        }
+    }
+}
